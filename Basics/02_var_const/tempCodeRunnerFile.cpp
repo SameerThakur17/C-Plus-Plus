@@ -1,0 +1,2 @@
+
+    devkikahania = 1000;
